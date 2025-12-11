@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelVista | Explore The World</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-plane-departure me-2"></i>Travel<span>Vista</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <a href="#booking" class="btn btn-travel">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h5 class="text-uppercase fw-bold mb-3" style="letter-spacing: 2px;">Start Your Adventure</h5>
+                    <h1 class="hero-title fw-bold">Explore The World <br>With Us</h1>
+                    <p class="lead mb-5 opacity-90">Discover new places and create unforgettable memories. We provide the best travel packages at affordable prices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Box -->
+    <div class="container search-container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="search-box">
+                    <form>
+                        <div class="row g-3 align-items-end">
+                            <div class="col-md-3">
+                                <label class="form-label"><i class="fas fa-map-marker-alt text-cyan me-1"></i> Destination</label>
+                                <input type="text" class="form-control" placeholder="Where to go?">
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label"><i class="far fa-calendar-alt text-cyan me-1"></i> Date</label>
+                                <input type="date" class="form-control">
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label"><i class="fas fa-user text-cyan me-1"></i> Travelers</label>
+                                <select class="form-select">
+                                    <option>1 Person</option>
+                                    <option>2 People</option>
+                                    <option>Family (3+)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <button type="button" class="btn btn-travel w-100 py-3">Search</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features / Services -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="service-box">
+                        <div class="service-icon"><i class="fas fa-route"></i></div>
+                        <h5>Best Tours</h5>
+                        <p class="text-muted small">Customized tour packages for every need.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="service-box">
+                        <div class="service-icon"><i class="fas fa-hotel"></i></div>
+                        <h5>Hotel Booking</h5>
+                        <p class="text-muted small">Luxury stays at affordable rates.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="service-box">
+                        <div class="service-icon"><i class="fas fa-plane"></i></div>
+                        <h5>Flight Tickets</h5>
+                        <p class="text-muted small">Cheap flights to anywhere in the world.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="service-box">
+                        <div class="service-icon"><i class="fas fa-passport"></i></div>
+                        <h5>Visa Support</h5>
+                        <p class="text-muted small">Hassle-free visa processing assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section id="destinations" class="section-padding bg-light-cyan">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h5 class="text-cyan">Dream Vacation</h5>
+                <h2>Popular Destinations</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800&auto=format&fit=crop" alt="Bali">
+                        <div class="dest-overlay">
+                            <span class="dest-price">$500</span>
+                            <h3>Bali, Indonesia</h3>
+                            <div class="text-warning small"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=800&auto=format&fit=crop" alt="Paris">
+                        <div class="dest-overlay">
+                            <span class="dest-price">$800</span>
+                            <h3>Paris, France</h3>
+                            <div class="text-warning small"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=800&auto=format&fit=crop" alt="Venice">
+                        <div class="dest-overlay">
+                            <span class="dest-price">$750</span>
+                            <h3>Venice, Italy</h3>
+                            <div class="text-warning small"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours & Packages -->
+    <section id="tours" class="section-padding">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5">
+                <div>
+                    <h5 class="text-cyan">Featured Tours</h5>
+                    <h2>Best Travel Packages</h2>
+                </div>
+                <a href="#" class="btn btn-outline-travel d-none d-md-block">View All</a>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Package 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="package-card">
+                        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?q=80&w=800&auto=format&fit=crop" class="package-img" alt="Beach">
+                        <div class="package-content">
+                            <div class="package-meta">
+                                <span><i class="far fa-clock text-cyan me-1"></i> 5 Days</span>
+                                <span><i class="fas fa-user-friends text-cyan me-1"></i> 2 People</span>
+                            </div>
+                            <h4>Maldives Beach Resort</h4>
+                            <p class="text-muted small">Enjoy the crystal clear waters and white sandy beaches of Maldives.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <h5 class="text-cyan mb-0 fw-bold">$1200</h5>
+                                <a href="#" class="btn btn-sm btn-outline-travel">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Package 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="package-card">
+                        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=800&auto=format&fit=crop" class="package-img" alt="Mountain">
+                        <div class="package-content">
+                            <div class="package-meta">
+                                <span><i class="far fa-clock text-cyan me-1"></i> 7 Days</span>
+                                <span><i class="fas fa-user-friends text-cyan me-1"></i> Group</span>
+                            </div>
+                            <h4>Swiss Alps Hiking</h4>
+                            <p class="text-muted small">Experience the breathtaking views and fresh air of the Switzerland mountains.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <h5 class="text-cyan mb-0 fw-bold">$1500</h5>
+                                <a href="#" class="btn btn-sm btn-outline-travel">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Package 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="package-card">
+                        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=800&auto=format&fit=crop" class="package-img" alt="City">
+                        <div class="package-content">
+                            <div class="package-meta">
+                                <span><i class="far fa-clock text-cyan me-1"></i> 3 Days</span>
+                                <span><i class="fas fa-user-friends text-cyan me-1"></i> Couple</span>
+                            </div>
+                            <h4>Cinque Terre Tour</h4>
+                            <p class="text-muted small">Explore the colorful villages and coastline of the Italian Riviera.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <h5 class="text-cyan mb-0 fw-bold">$900</h5>
+                                <a href="#" class="btn btn-sm btn-outline-travel">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Parallax -->
+    <section class="stats-section">
+        <div class="stats-overlay"></div>
+        <div class="container position-relative z-2">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <h5>Destinations</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <div class="stat-number">15k</div>
+                        <h5>Happy Travelers</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <div class="stat-number">100+</div>
+                        <h5>Tour Guides</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <div class="stat-number">20</div>
+                        <h5>Years Experience</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h5 class="text-cyan">Memories</h5>
+                <h2>Travel Gallery</h2>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-3 col-6">
+                    <img src="https://images.unsplash.com/photo-1517480448885-d5c53555ba8c?q=80&w=599&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="gallery-img" alt="Gallery 1">
+                </div>
+                <div class="col-md-3 col-6">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop" class="gallery-img" alt="Gallery 2">
+                </div>
+                <div class="col-md-3 col-6">
+                    <img src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=800&auto=format&fit=crop" class="gallery-img" alt="Gallery 3">
+                </div>
+                <div class="col-md-3 col-6">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop" class="gallery-img" alt="Gallery 4">
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1474&auto=format&fit=crop" class="gallery-img" alt="Gallery 5">
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1574&auto=format&fit=crop" class="gallery-img" alt="Gallery 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Booking Form -->
+    <section id="booking" class="section-padding booking-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-form">
+                        <div class="text-center mb-5">
+                            <h5 class="text-cyan">Plan Your Trip</h5>
+                            <h2>Get In Touch</h2>
+                            <p class="text-muted">Ready to start your journey? Fill out the form below and our agents will contact you shortly.</p>
+                        </div>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name">
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Email Address">
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="tel" class="form-control" placeholder="Phone Number">
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Destination Interest">
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" rows="4" placeholder="Message / Special Requests"></textarea>
+                                </div>
+                                <div class="col-12 text-center mt-3">
+                                    <button class="btn btn-travel w-100 py-3">Send Inquiry</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a href="#" class="navbar-brand text-white d-block mb-3">Travel<span class="text-cyan">Vista</span></a>
+                    <p class="small">We make your dreams come true. Explore the world with the most trusted travel agency. Your adventure begins here.</p>
+                    <div class="mt-4">
+                        <a href="#" class="me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3 fs-5"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3 fs-5"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3 fs-5"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Home</a></li>
+                        <li class="mb-2"><a href="#">Destinations</a></li>
+                        <li class="mb-2"><a href="#">Tours</a></li>
+                        <li class="mb-2"><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">FAQ</a></li>
+                        <li class="mb-2"><a href="#">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#">Terms & Conditions</a></li>
+                        <li class="mb-2"><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5>Newsletter</h5>
+                    <p class="small">Subscribe to get the latest travel updates and deals.</p>
+                    <div class="input-group">
+                        <input type="text" class="form-control border-0" placeholder="Your Email">
+                        <button class="btn btn-travel" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-5 pt-3 text-center">
+                <small>&copy; 2023 TravelVista Agency. All Rights Reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
